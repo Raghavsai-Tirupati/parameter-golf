@@ -1,0 +1,11 @@
+{
+  "author": "Raghav",
+  "github_id": "TODO",
+  "name": "Int6 QAT + MLP3x + Sliding Window Eval",
+  "blurb": "9-layer 512-dim transformer with 3x MLP expansion (hidden=1536), int6 QAT via STE (zero quant gap), per-row int6 quantization with zstd-22 compression, fp16 tied embedding export, tuned Muon (momentum 0.99, WD via grad_clip=0.3), sliding window evaluation at stride=64.",
+  "date": "TODO",
+  "val_loss": "TODO",
+  "val_bpb": "TODO",
+  "bytes_total": "TODO",
+  "bytes_code": "TODO"
+}
